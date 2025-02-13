@@ -10,7 +10,7 @@ So, we agreed to do:
 3. Creation of UML diagrams and examples to make sure we were on the same page and avoid misunderstandings.
 
 The sprint goal is to develop a functional display of the map and troops, with all the details possible (visibility, walls, traps ...) as well as develop a flexible and maintenable foundation for future sprints.  
-For sprint 2 we chose the following user stories to implement:
+For sprint 1 we chose the following user stories to implement:
 (With same enumeration and category as in _Product Backlog_)
 ### 1. Story 1 - BOARD:  
 Description: As a user I want to have a map / board with coordinates so I can see the different elements of the game.  
