@@ -30,11 +30,12 @@ During the sprint we have achieved most of our objectives, and worked in differe
 * We have determined the roles of the team, being Timofey Matveev the **Github master**, Arturo Hernández Escobar the **product owner** and Sergio Macías Valdés the **scrum master**.
 * We have developed the user stories of the project, and included them in the product backlog.
 * We created the Agile inception document and the different issues inside the project. 
+* We started developing the project according to the user stories.
 
 ## Sprint Retrospective
 ### What did go well during the sprint? 
 The team showed a great teamwork during the development of the backlog, where we all are understanding the project and being able to contribute and debate the ideas proposed. The work was also distributed equally and done properly, and the creation of different roles makes the team to work in a organized way.
 ### What did go wrong during the sprint?
-We had some issues developing the project and issues (the user stories) which delayed work and caused confusion in the team. We are also adapting to the Scrum method, and adapting to the daily meetings and the sprint planning.
+We had some issues developing the project and issues (the user stories) which delayed work and caused confusion in the team. We are also adapting to the Scrum method, and adapting to the daily meetings and the sprint planning. It is worth mentioning that we have certain problems debating and aggreing in certain parts of the game, causing a loss in time and productivity.
 ### What can we learn and improve for next sprint?
-We mostly need to continue working and learning about the Scrum methodology, so we can be more efficient in the meetings and development of code, as well as being faster with the sprint planning and the division of work. We also need to learn more about Github and how to use it correctly.
+We mostly need to continue working and learning about the Scrum methodology, so we can be more efficient in the meetings and development of code, as well as being faster with the sprint planning and the division of work. We also need to learn more about Github and how to use it correctly. We will develop a system for faster debates and opinions.
