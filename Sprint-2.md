@@ -25,7 +25,11 @@ Description: As a user I want to be able to pass the turn, so I am not obligated
 **Size:** Small (Around 1-2 hours).  
 **Priority:** P0 (Vital for the development).
 ## Sprint Review
-
+During this sprint, we achieved most of our objectives, reaching a solid state of the game where it can be played, a summary of the achieved results are:
+-- Development of **commands** so the user can manage the troops, and communicate with the game.  
+-- Development of **movement** (which has a pathfinding algorithm), so the troop goes to a given cell following a valid path (i.e traversing the map, without going through any walls, recognizing the valid position...).
+-- Development of the concept of **aim**, establishing a danger tile and a system to identify if the troop dies when moving.
+-- Development of a **controller** to manage the course of the game, catching the commands, showing and updating the game.
 ## Sprint Retrospective
 ### What did go well during the sprint? 
 ### What did go wrong during the sprint?
