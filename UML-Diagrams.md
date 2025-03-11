@@ -11,4 +11,5 @@ With the following activity diagram:
 ## Sequence diagrams:
 ![Aim_sequence_diagram_1](https://github.com/user-attachments/assets/eb44f586-be60-41a3-bf03-48dd330fb557)
 ![Board_Representation_Diagram](https://github.com/user-attachments/assets/224b22d2-5178-46b3-be1b-c7021e933d04)
-![Board_Representation_Diagram_1](https://github.com/user-attachments/assets/5b3128e5-1164-44f5-aae4-c583bbc7d865)
+![Activity_Diagram](https://github.com/user-attachments/assets/0a0194ef-8166-4bb1-8a6d-b67ccb407250)
+
