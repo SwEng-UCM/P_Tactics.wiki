@@ -24,7 +24,17 @@ Our product backlog contains this user stories:
 2. As a user I want to be able to win after defeating all enemies.
 3. As a user I want to win by reaching a key tile (in case of continuous stalemate).
 
+### GUI
+1. As a user I want to be able to see the map, so I can see what is happening in the game.  
+2. As a user I want to be able to execute the commands over the GUI, so it is easier to execute the commands.  
+3. As a user I want to be able to click on my troop to select it, so it is easier to move and do my turn.
+4. As a user I want to be able to get help / instructions, to understand how to play the game.
+5. As a user I want to be able to (once I select a troop) move my troop by clicking in the cell to move.
 
-### DEVELOPER
+### DEVELOPER // REQUIREMENTS
 1. As a developer I want developer commands in order to make debugging more efficient.
+2. As a user I want to be able to have an undo command, so I can undo my actions in case I have made an error.
+3. As a user I want to be able to save/load my games, so I can continue playing later.
+4. As a developer I want to play with a **automatic player**, so I can play without needing friends.
+5. As a user I want to be able to play with other players in each PC, so we do not have to share computer.
 
