@@ -30,6 +30,7 @@ Our product backlog contains this user stories:
 3. As a user I want to be able to click on my troop to select it, so it is easier to move and do my turn.
 4. As a user I want to be able to get help / instructions, to understand how to play the game.
 5. As a user I want to be able to (once I select a troop) move my troop by clicking in the cell to move.
+6. As a user I want to have a main window so the game looks more professional and well built.
 
 ### DEVELOPER // REQUIREMENTS
 1. As a developer I want developer commands in order to make debugging more efficient.
