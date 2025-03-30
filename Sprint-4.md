@@ -40,8 +40,11 @@ Description: As a user I want to be able to have an undo command, so I can undo 
 
 
 ## Sprint Review
-
+We achieved the sprint goal, created a succesful and good-looking graphical interface for the user, which is intuitive and makes this game more easy to understand for the new players. However, as a team, we dedicated more time than we estimated in the development of the GUI and underestimated auser story, so we could not complete all user stories ( **NOT COMPLETED** "As a user I want to be able to have an undo command, so I can undo my actions in case I have made an error."), on the brightsight, we have a sketch of how to implement it in our program.
 ## Sprint Retrospective
-### What did go well during the sprint? 
-### What did go wrong during the sprint?
-### What can we learn and improve for next sprint?
+### What did go well during the sprint?  
+The use of plugins and different resources we knew/learnt were an incredible help to the development. Good communication and the daily reunions have been a good help to find and correct the issues and bugs in our proyect.  
+### What did go wrong during the sprint?  
+We faced several problems during this sprint, the late start of the sprint, certain problems with the plugins in some members and the development of a closed part of the game (the GUI) caused a bottleneck, where the work was not distributed properly and where certain members have not been able to contribute as much as others.  
+### What can we learn and improve for next sprint?  
+We have taken notes of the mistakes and misunderstandings that happened during the sprint, and determine to (for future sprints) establish clearer and specially close objectives to all members (as sometimes we complete other tasks apart from the one we were assigned), doing the meetings earlier to assure enough time to work and debate less on how to solve certain problems. 
