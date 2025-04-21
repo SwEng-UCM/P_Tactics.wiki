@@ -27,7 +27,11 @@ Description: As a user I want the map to include different interactables in orde
 **Size:** Small (Around 2-3 hours).  
 **Priority:** P2 (Needed for the development).  
 ## Sprint Review
+Overall it has been perhaps the most productive sprint to the date (also the longest). The task distribution has allowed everyone to work on a distinct task without much overlapping but still maintaining communication to avoid any major problems. With everyone doing a distinct task, however, has come a slight lack of code review. We have focused on progressing the code and implementing new features while ignoring some bugs and inefficiencies leftover from previous sprints. 
 ## Sprint Retrospective
-### What did go well during the sprint?  
-### What did go wrong during the sprint?  
+### What did go well during the sprint? 
+Organization and overall work/productiveness. 
+### What did go wrong during the sprint?
+The maintenance of the code, choosing to ignore some bugs for the benefit of quick progress 
 ### What can we learn and improve for next sprint?  
+For the next sprint, since most core features have been implemented, we will be maintining a distinct separation of tasks, as it has worked very well. However, we will be focusing on reparing, improving and optimizing our existing code.
