@@ -1,4 +1,4 @@
-The user stories are divided between the 3 main parts in designing the game, the map, the troops and the controller that handles the continuity of the game. We also added a categoy centered to the developer (us) to develop a testing mechanisms in order to check that the game works well and our features function correctly.
+The user stories are divided between the 4 main parts in designing the game, the map, the troops and the controller that handles the continuity of the game. We also added a category centered to the developer (us) to develop a testing mechanisms in order to check that the game works well and our features function correctly.
 Our product backlog contains this user stories:
 ### TROOPS
 1. As a user I want to have different types of troops in the game
