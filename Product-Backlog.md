@@ -1,12 +1,13 @@
 The user stories are divided between the 3 main parts in designing the game, the map, the troops and the controller that handles the continuity of the game. We also added a categoy centered to the developer (us) to develop a testing mechanisms in order to check that the game works well and our features function correctly.
 Our product backlog contains this user stories:
 ### TROOPS
-1. As a user I want my troops to move so I can command them. 
-2. As a user I want to be able to control the movement of my troops so I can choose which tiles they pass through.
-3. As a user I want my troops to be able to shoot so I can kill those of my rival.
-4. As a user I want my troops to be able to perform actions to spice up the game / add complexity.
-5. As a user I want my troops to be able to die so the game has an end.
-6. As a user I want to be able to pass the turn.
+1. As a user I want to have different types of troops in the game
+2. As a user I want my troops to move so I can command them. 
+3. As a user I want to be able to control the movement of my troops so I can choose which tiles they pass through.
+4. As a user I want my troops to be able to shoot so I can kill those of my rival.
+5. As a user I want my troops to be able to perform actions to spice up the game / add complexity.
+6. As a user I want my troops to be able to die so the game has an end.
+7. As a user I want to be able to pass the turn.
 
 
 ### BOARD 
