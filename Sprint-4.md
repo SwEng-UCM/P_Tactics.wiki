@@ -32,7 +32,7 @@ Description: "As a user I want to have a main window so the game looks more prof
 **Size:** Small (Less than 2 hours).  
 **Priority:** P2 (Needed  but not crucial for the development).  
 ### 7. Story 2 - Requirements:  
-Description: "As a user I want to be able to have an undo command, so I can undo my actions in case I have made an error."
+Description: "As a user I want to be able to have an undo command, so I can undo my actions in case I have made an error."                    
 **Size:** Medium (Around 2-3 hours).  
 **Priority:** P1 (Important for the development).  
 
