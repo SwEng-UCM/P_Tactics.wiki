@@ -27,7 +27,7 @@ Description: "As a user I want the map to only show information my troops can se
 
 ## Sprint Review
 During the sprint we have achieved most of our objectives, and worked in different aspects:
-* We have determined the roles of the team, being Timofey Matveev the **Github master**, Arturo Hernández Escobar the **product owner** and Sergio Macías Valdés the **scrum master**.
+* We have determined the roles of the team as follows:Timofey Matveev, the **Github master**; Arturo Hernández Escobar, the **product owner**; and Sergio Macías Valdés, the **scrum master**.
 * We have developed the user stories of the project, and included them in the product backlog.
 * We created the Agile inception document and the different issues inside the project. 
 * We started developing the project according to the user stories.
