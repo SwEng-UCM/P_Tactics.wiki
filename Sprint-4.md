@@ -28,7 +28,7 @@ Description: "As a user I want to be able to (once I select a troop) move my tro
 **Size:** Small (Around 2-3 hours).  
 **Priority:** P0 (Vital for the development).  
 ### 6. Story 6 - GUI:  
-Description: "As a user I want to have a main window so the game looks more professional and well built."
+Description: "As a user I want to have a main window so the game looks more professional and well built."             
 **Size:** Small (Less than 2 hours).  
 **Priority:** P2 (Needed  but not crucial for the development).  
 ### 6. Story 2 - Requirements:  
