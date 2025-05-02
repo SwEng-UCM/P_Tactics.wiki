@@ -2,8 +2,8 @@ Documentation describing the sprint 6, done and developed between the 22/04/2025
 Included in the documentation the Sprint Planning, the Sprint Review and the Sprint Retrospective
 
 ## Sprint Planning
-**Sprint Goal:** For the sixth sprint, we are going to improve the last parts of the game, as well as fullfil the last requirements of the project, mainly focusing on the documentation, the CPU and the multiplayer LAN conection.
-Also, we are aiming to refactor and add the mechanics we could not add in the last sprint.
+**Sprint Goal:** For the sixth sprint, we are going to improve the last parts of the game, as well as fulfill the last requirements of the project, mainly focusing on the documentation, the CPU and the multiplayer LAN conection.           
+In addition, we are aiming to refactor and add the mechanics we could not add in the last sprint.            
 For **sprint 6** we chose the following user stories to implement:
 (With same enumeration and category as in _Product Backlog_)
 ### 1. Story 4 - Requirements (Improve only, it was implemented in sprint 5) : 
