@@ -3,7 +3,7 @@ Included in the documentation the Sprint Planning, the Sprint Review and the Spr
 
 ## Sprint Planning
 **Sprint Goal:** For the fourth sprint, we are going to develop a functional display of the game outside the console with all the details possible (visibility, walls, traps ...), creating a more intuitive and formal graphical interface. In other words, the GUI.                      
-In addition, we are aiming to develop a flexible and [mainenable] system for adding components in future sprints.  
+In addition, we are aiming to develop a flexible and maintainable system for adding components in future sprints.  
 For **sprint 4** we chose the following user stories to implement:
 (With same enumeration and category as in _Product Backlog_)
 (All tasks are considered small since the WindowBuilder plugin has eased the workload immensely)
