@@ -5,23 +5,23 @@ Included in the documentation the Sprint Planning, the Sprint Review and the Spr
 The sprint goal for this sprint is: "Reach a playable state of the game, where troops can be commanded (with aim and move), and turns can be played." We aim to create an autonomous controller to manage the game (with commands), as well as the troops to be able to aim at directions and move properly.
 We have selected the following user stories to be implemented into the game:
 ### 1. Story 2 - TROOPS:  
-Description: As a user I want to be able to control the movement of my troops so I can choose which tiles they pass through.  
+Description: "As a user I want to be able to control the movement of my troops so I can choose which tiles they pass through."  
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P1 (Important for the development).
 ### 2. Story 5 - TROOPS:  
-Description: As a user I want my troops to be able to die so the game has an end.  
+Description: "As a user I want my troops to be able to die so the game has an end."  
 **Size:** Small (Around 1-2 hours).  
 **Priority:** P0 (Vital for the development).
 ### 3. Story 1 - CONTROL:  
-Description: As a user I want to have an ordered turn, so I can play the game and develop my strategy.  
+Description: "As a user I want to have an ordered turn, so I can play the game and develop my strategy."  
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P1 (Important for the development).
 ### 4. Story 2 - CONTROL:  
-Description: As a user I want to be able to win after defeating all enemies.   
+Description: "As a user I want to be able to win after defeating all enemies."   
 **Size:** Small (Around 1-2 hours).  
 **Priority:** P1 (Important for the development).
 ### 5. Story 6 - TROOPS:  
-Description: As a user I want to be able to pass the turn, so I am not obligated to move all my troops.  
+Description: "As a user I want to be able to pass the turn, so I am not obligated to move all my troops."  
 **Size:** Small (Around 1-2 hours).  
 **Priority:** P0 (Vital for the development).
 ## Sprint Review
