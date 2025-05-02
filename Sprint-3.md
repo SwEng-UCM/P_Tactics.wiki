@@ -2,7 +2,7 @@ Documentation describing the sprint 3, done and developed between the 26/02/2025
 Included in the documentation the Sprint Planning, the Sprint Review and the Sprint Retrospective
 
 ## Sprint Planning
-The sprint goal for this sprint is: "Give diversity and dynamism to the game, with new maps, mechanics and type of troops." We are focusing on the development of characteristic features of our game, such as a sniper, a melee attacker and a attack soldier, amongst others. 
+The sprint goal for this sprint is: "Give diversity and dynamism to the game, with new maps, mechanics and type of troops." We are focusing on the development of characteristic features of our game, such as a sniper, a melee attacker and an attack soldier, amongst others. 
 We have selected the following user stories to be implemented into the game:
 ### 1. Story 7 - TROOPS:  
 Description: As a user I want to be able to have a sniper troop with a special ability, range and movement so the game has more variety.  
