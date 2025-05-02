@@ -1,4 +1,4 @@
-Documentation describing the sprint 5, done and developed between the 08/04/2025 - //2025.
+Documentation describing the sprint 5, done and developed between the 08/04/2025 - 22/04/2025.
 Included in the documentation the Sprint Planning, the Sprint Review and the Sprint Retrospective
 
 ## Sprint Planning
