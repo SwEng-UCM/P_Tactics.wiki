@@ -13,15 +13,15 @@ The sprint goal is to develop a functional display of the map and troops, with a
 For sprint 1 we chose the following user stories to implement:
 (With same enumeration and category as in _Product Backlog_)
 ### 1. Story 1 - BOARD:  
-Description: As a user I want to have a map / board with coordinates so I can see the different elements of the game.  
+Description: "As a user I want to have a map / board with coordinates so I can see the different elements of the game."  
 **Size:** Medium (Around 2-3 hours).  
 **Priority:** P0 (Vital for the development).  
 ### 2. Story 1 - TROOPS:  
-Description: As a user I want my troops to move so I can command them.  
+Description: "As a user I want my troops to move so I can command them."  
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P0 (Vital for the development).  
 ### 3. Story 2 - BOARD:  
-Description: As a user I want the map to only show information my troops can see in order to make strategy more interesting.  
+Description: "As a user I want the map to only show information my troops can see in order to make strategy more interesting."  
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P0 (Vital for the development).  
 
