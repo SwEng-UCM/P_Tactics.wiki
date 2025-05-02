@@ -2,7 +2,7 @@ Documentation describing the sprint 1, done and developed between the 04/02/2025
 Included in the documentation the Sprint Planning, the Sprint Review and the Sprint Retrospective
 
 ## Sprint Planning
-For the first sprint, we wanted to establish the foundations of the project and making sure that all the developers have the same view of the project.
+For the first sprint, we wanted to establish the foundations of the project and make sure that all the developers have the same view of the project.
 So, we agreed to do: 
 1. Creation of the **repository**, as well as the **project** to set our issues and plan the next sprints
 1. Development of the **product backlog**.
