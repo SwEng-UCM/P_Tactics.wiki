@@ -13,11 +13,11 @@ Description: As a user I want to be able to have a melee troop (nickname "Cloake
 **Size:** Medium (Around 3-4 hours).  
 **Priority:** P1 (Important for the development).
 ### 3. Story 9 - TROOPS:  
-Description: As a user I want to be able to have a attack soldier (nickname "FastSoldier") with a special ability, range and movement so the game has more variety.    
+Description: As a user I want to be able to have a attack soldier (nickname "FastSoldier") with a special ability, range and movement so the game has more variety.                       
 **Size:** Medium (Around 3-4 hours).  
 **Priority:** P1 (Important for the development).
 ### 4. Story 8 - BOARD:  
-Description: As a user I want to be able to have a variety of maps to choose from when playing, so the game is more interesting.         
+Description: As a user I want to be able to have a variety of maps to choose from when playing, so the game is more interesting.                           
 **Size:** Medium (Around 3-4 hours).  
 **Priority:** P2 (Needed for the development).
 
