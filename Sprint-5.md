@@ -2,8 +2,8 @@ Documentation describing the sprint 5, done and developed between the 08/04/2025
 Included in the documentation the Sprint Planning, the Sprint Review and the Sprint Retrospective
 
 ## Sprint Planning
-**Sprint Goal:** For the fifth sprint, we are going to create the save/load command as well as a system to undo your actions, a automated player that has 3 difficulty levels, and a development in game logic (add traps, maps...)  
-Also, we are aiming to refactor the GUI to make it more flexible and understandable for the user.  
+**Sprint Goal:** For the fifth sprint, we are going to create the save/load command as well as a system to undo your actions, an automated player that has 3 difficulty levels, and a development in game logic (add traps, maps...)  
+In addition, we are aiming to refactor the GUI to make it more flexible and understandable for the user.  
 For **sprint 5** we chose the following user stories to implement:
 (With same enumeration and category as in _Product Backlog_)
 ### 1. Story 4 - Requirements:  
