@@ -6,7 +6,7 @@ Included in the documentation the Sprint Planning, the Sprint Review and the Spr
 Also, we are aiming to develop a flexible and mainenable system for adding components in future sprints.  
 For **sprint 4** we chose the following user stories to implement:
 (With same enumeration and category as in _Product Backlog_)
-(_All tasks are considered small since the WindowBuilder plugin has eased the workload immensely)
+(All tasks are considered small since the WindowBuilder plugin has eased the workload immensely)
 ### 1. Story 1 - GUI:  
 Description: "As a user I want to be able to see the map, so I can see and intuitively understand what is happening in the game."  
 **Size:** Small (Less than 2 hours).  
