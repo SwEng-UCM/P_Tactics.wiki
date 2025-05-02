@@ -9,7 +9,7 @@ So, we agreed to do:
 2. Development of the **Agile Inception document**.
 3. Creation of UML diagrams and examples to make sure we were on the same page and avoid misunderstandings.
 
-The sprint goal is to develop a functional display of the map and troops, with all the details possible (visibility, walls, traps ...) as well as develop a flexible and maintenable foundation for future sprints.  
+The sprint goal is to develop a functional display of the map and troops, with all the details possible (visibility, walls, traps ...) as well as develop a flexible and maintainable foundation for future sprints.  
 For sprint 1 we chose the following user stories to implement:
 (With same enumeration and category as in _Product Backlog_)
 ### 1. Story 1 - BOARD:  
