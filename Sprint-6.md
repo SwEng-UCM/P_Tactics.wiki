@@ -15,7 +15,7 @@ Description: "As a user I want to win by reaching a key tile (in case of continu
 **Size:** Small (Less than 2 hours).    
 **Priority:** P0 (Vital for the development).  
 ### 3. Story 5 - GUI:  
-Description: "As a user I want to be able to play with other players on each PC, so we do not have to share computer."  
+Description: "As a user I want to be able to play with other players on each PC, so we do not have to share computers."  
 **Size:** Large (Around 2-3 hours).  
 **Priority:** P0 (Vital for the development).  
 ## Sprint Review
