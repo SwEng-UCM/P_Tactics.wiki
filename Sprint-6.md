@@ -7,7 +7,7 @@ In addition, we are aiming to refactor and add the mechanics we could not add in
 For **sprint 6** we chose the following user stories to implement:
 (With same enumeration and category as in _Product Backlog_)
 ### 1. Story 4 - Requirements (Improve only, it was implemented in sprint 5) : 
-Description: "As a developer I want to play with a automatic player, so I can play without needing friends."   
+Description: "As a developer I want to play with an automatic player, so I can play without needing friends."   
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P0 (Vital for the development).  
 ### 2. Story 3 - Objectives:  
