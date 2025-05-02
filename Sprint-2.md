@@ -8,19 +8,19 @@ We have selected the following user stories to be implemented into the game:
 Description: As a user I want to be able to control the movement of my troops so I can choose which tiles they pass through.  
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P1 (Important for the development).
-### 1. Story 5 - TROOPS:  
+### 2. Story 5 - TROOPS:  
 Description: As a user I want my troops to be able to die so the game has an end.  
 **Size:** Small (Around 1-2 hours).  
 **Priority:** P0 (Vital for the development).
-### 1. Story 1 - CONTROL:  
+### 3. Story 1 - CONTROL:  
 Description: As a user I want to have an ordered turn, so I can play the game and develop my strategy.  
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P1 (Important for the development).
-### 1. Story 2 - CONTROL:  
+### 4. Story 2 - CONTROL:  
 Description: As a user I want to be able to win after defeating all enemies.   
 **Size:** Small (Around 1-2 hours).  
 **Priority:** P1 (Important for the development).
-### 1. Story 6 - TROOPS:  
+### 5. Story 6 - TROOPS:  
 Description: As a user I want to be able to pass the turn, so I am not obligated to move all my troops.  
 **Size:** Small (Around 1-2 hours).  
 **Priority:** P0 (Vital for the development).
