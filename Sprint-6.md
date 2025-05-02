@@ -10,11 +10,11 @@ For **sprint 6** we chose the following user stories to implement:
 Description: As a developer I want to play with a automatic player, so I can play without needing friends.   
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P0 (Vital for the development).  
-### 4. Story 3 - Objectives:  
+### 2. Story 3 - Objectives:  
 Description: As a user I want to win by reaching a key tile (in case of continuous stalemate).  
 **Size:** Small (Less than 2 hours).    
 **Priority:** P0 (Vital for the development).  
-### 5. Story 5 - GUI:  
+### 3. Story 5 - GUI:  
 Description: As a user I want to be able to play with other players in each PC, so we do not have to share computer.  
 **Size:** Large (Around 2-3 hours).  
 **Priority:** P0 (Vital for the development).  
