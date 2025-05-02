@@ -7,7 +7,7 @@ In addition, we are aiming to refactor the GUI to make it more flexible and unde
 For **sprint 5** we chose the following user stories to implement:
 (With same enumeration and category as in _Product Backlog_)
 ### 1. Story 4 - Requirements:  
-Description: As a developer I want to play with a automatic player, so I can play without needing friends.   
+Description: As a developer I want to play with an automatic player, so I can play without needing friends.   
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P0 (Vital for the development).  
 ### 2. Story 2 - Requirements:  
