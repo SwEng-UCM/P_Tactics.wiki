@@ -33,5 +33,5 @@ All proposed objectives have been solidly implemented and the sprint goal was de
 Organization and overall work/productiveness. The task distribution has allowed everyone to work on a distinct task without much overlapping but still maintaining communication to avoid any major problems.
 ### What went wrong during the sprint?  
 With everyone doing a distinct task, however, has come a slight lack of code review. So the maintenance of the code has downgraded a bit, choosing to ignore some bugs for the benefit of quick progress.  
-### What can we learn and improve for next sprint?    
+### What can we learn and improve for the next sprint?    
 For the next sprint, since most core features have been implemented, we will be maintaining a distinct separation of tasks, as it has worked very well. However, we will be focusing on repairing, improving and optimizing our existing code, we will also work on establishing better systems to ensure a better code maintenance for the next time. 
