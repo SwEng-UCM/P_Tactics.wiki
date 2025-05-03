@@ -35,5 +35,5 @@ We may add new troops and mechanics in the following sprints, and improve the ma
 The use of smaller and more compact user stories, the improvement of the product backlog and the division into smaller pieces with shorter deadlines improved the efficiency and work capacity of the project, and enabled us to dedicate a few days to debug and find errors properly.
 ### What went wrong during the sprint?
 Whilst the sprint went well, the code developed is unclear and without comments, making the logic of the game less intuitive and harder to understand for other members and foreigners. Furthermore, the differences between our ideas sometimes are left not specified, creating a difference of concepts between the members.
-### What can we learn and improve for next sprint?
+### What can we learn and improve for the next sprint?
 Explaining the developed code, either by comments and/or meetings, will improve the cohesion of the team. We will also improve the internal debates to be settled faster and clearer.
