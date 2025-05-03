@@ -31,9 +31,9 @@ We achieved the sprint goal, created the new mechanics and troops, and there is 
 
 We may add new troops and mechanics in the following sprints, and improve the map selector after the development of GUI.
 ## Sprint Retrospective
-### What did go well during the sprint? 
-The use of smaller and more compact user stories, the improvement of the product backlog and the division into smaller pieces with shorter deathlines improved the efficiency and work capacity of the project, and enabled us to dedicate a few days to debug and find errors properly.
-### What did go wrong during the sprint?
-Whilst the sprint went well, the code developed is unclear and without comments, making the logic of the game less intuitive and harder to understand for other memebers and foreigners. Futhermore, the difference between our ideas sometimes are left not specified, creating a difference of concepts between the members.
+### What went well during the sprint? 
+The use of smaller and more compact user stories, the improvement of the product backlog and the division into smaller pieces with shorter deadlines improved the efficiency and work capacity of the project, and enabled us to dedicate a few days to debug and find errors properly.
+### What went wrong during the sprint?
+Whilst the sprint went well, the code developed is unclear and without comments, making the logic of the game less intuitive and harder to understand for other members and foreigners. Furthermore, the differences between our ideas sometimes are left not specified, creating a difference of concepts between the members.
 ### What can we learn and improve for next sprint?
 Explaining the developed code, either by comments and/or meetings, will improve the cohesion of the team. We will also improve the internal debates to be settled faster and clearer.
