@@ -22,4 +22,4 @@ Description: "As a user I want to be able to play with other players on each PC,
 ## Sprint Retrospective
 ### What went well during the sprint? 
 ### What went wrong during the sprint?    
-### What can we learn and improve for next sprint?    
+### What can we learn and improve for the next sprint?    
