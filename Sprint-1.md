@@ -34,7 +34,7 @@ During the sprint we have achieved most of our objectives, and worked in differe
 
 ## Sprint Retrospective
 ### What went well during the sprint? 
-The team showed a great teamwork during the development of the backlog, where we all are understanding the project and being able to contribute and debate the ideas proposed. The work was also distributed equally and done properly, and the creation of different roles makes the team to work in a organized way.
+The team showed great teamwork during the development of the backlog, where we all are understanding the project and being able to contribute and debate the ideas proposed. The work was also distributed equally and done properly, and the creation of different roles makes the team work in an organized way.
 ### What went wrong during the sprint?
 We had some issues developing the project and issues (the user stories) which delayed work and caused confusion in the team. We are also adapting to the Scrum method, and adapting to the daily meetings and the sprint planning. It is worth mentioning that we have certain problems debating and aggreing in certain parts of the game, causing a loss in time and productivity.
 ### What can we learn and improve for next sprint?
