@@ -26,6 +26,7 @@ We achieved the sprint goal, created the new mechanics and troops, and there is 
 * Created new troops (now we have a **sniper**, a **smoker** and a **lightTroop**).
 * **Map Selector** and **maps** can be added and chosen easily.
 * The **code** has been **cleaned** and **refactored**.
+* We have selected our **Team Advocate** and **Documentation lead** to be Alyssa Chioldin.
 * Redid the **product backlog**, added a few more **user stories** and resized them with **planning poker**.
 
 We may add new troops and mechanics in the following sprints, and improve the map selector after the development of GUI.
