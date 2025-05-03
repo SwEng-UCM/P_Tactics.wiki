@@ -20,6 +20,6 @@ Description: "As a user I want to be able to play with other players on each PC,
 **Priority:** P0 (Vital for the development).  
 ## Sprint Review
 ## Sprint Retrospective
-### What did go well during the sprint? 
-### What did go wrong during the sprint?    
+### What went well during the sprint? 
+### What went wrong during the sprint?    
 ### What can we learn and improve for next sprint?    
