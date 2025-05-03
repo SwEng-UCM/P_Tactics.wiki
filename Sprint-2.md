@@ -35,5 +35,5 @@ During this sprint, we achieved most of our objectives, reaching a solid state o
 During the sprint, we improved in the division of work and the application of the Scrum methods, which improved our productivity and the resolution of work. The different roles have resulted to be effective and useful to the group to solve questions and problems, and to express the concerns of the group.
 ### What went wrong during the sprint?
 During the sprint planning, we were too ambitious with our plans, without taking into account the different setbacks or obstacles, leading to working overtime and in a hurry. We tried to do Pair Programming but it didn't go as intended, where we were not as productive with each other, and the division of work was messy and not well-distributed.
-### What can we learn and improve for next sprint?
+### What can we learn and improve for the next sprint?
 We need to develop a better system to divide the work and to improve the workload we assign, we need to do better sprint planning and establish boundaries and rules if we are doing pair programming, as well as creating a calendar to know when different aspects are being developed.
