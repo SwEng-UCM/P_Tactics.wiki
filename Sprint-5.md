@@ -29,9 +29,9 @@ Description: "As a user I want the map to include different interactables in ord
 ## Sprint Review
 All proposed objectives have been solidly implemented and the sprint goal was definitely achieved. Overall it has been perhaps the most productive sprint to the date (also the longest). We have focused on progressing the code and implementing new features while ignoring some bugs and inefficiencies leftover from previous sprints. Mostly, the effort was dedicated towards building to fulfill the criteria of the project.
 ## Sprint Retrospective
-### What did go well during the sprint? 
+### What went well during the sprint? 
 Organization and overall work/productiveness. The task distribution has allowed everyone to work on a distinct task without much overlapping but still maintaining communication to avoid any major problems.
-### What did go wrong during the sprint?  
+### What went wrong during the sprint?  
 With everyone doing a distinct task, however, has come a slight lack of code review. So the maintenance of the code has downgraded a bit, choosing to ignore some bugs for the benefit of quick progress.  
 ### What can we learn and improve for next sprint?    
-For the next sprint, since most core features have been implemented, we will be maintining a distinct separation of tasks, as it has worked very well. However, we will be focusing on reparing, improving and optimizing our existing code, we will also work in establishing better systems to assure a better code manteinance for the next time.  
+For the next sprint, since most core features have been implemented, we will be maintaining a distinct separation of tasks, as it has worked very well. However, we will be focusing on repairing, improving and optimizing our existing code, we will also work on establishing better systems to ensure a better code maintenance for the next time. 
