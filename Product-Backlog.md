@@ -18,6 +18,7 @@ Our product backlog contains this user stories:
 5. As a user I want the map to include hazards/obstacles so the game is more interesting.
 6. As a user I want the map to include different interactables in order to make the game more interesting.
 7. As a pair of users we want the game to change views from one another so we can play together.
+8. As a user I want to be able to have a variety of maps to choose from when playing, so the game is more interesting.
 
 
 ### OBJECTIVES/CONTROL
