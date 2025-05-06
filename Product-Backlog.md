@@ -39,4 +39,5 @@ Our product backlog contains this user stories:
 3. As a user I want to be able to save/load my games, so I can continue playing later.
 4. As a developer I want to play with a **automatic player**, so I can play without needing friends.
 5. As a user I want to be able to play with other players in each PC, so we do not have to share computer.
+6. As a user I want to be able to have a redo command, so I can redo my actions in case I have made an error.
 
