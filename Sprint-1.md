@@ -15,15 +15,24 @@ For sprint 1 we chose the following user stories to implement:
 ### 1. Story 1 - BOARD:  
 Description: "As a user I want to have a map / board with coordinates so I can see the different elements of the game."  
 **Size:** Medium (Around 2-3 hours).  
-**Priority:** P0 (Vital for the development).  
-### 2. Story 1 - TROOPS:  
-Description: "As a user I want my troops to move so I can command them."  
-**Size:** Large (Around 3-4 hours).  
-**Priority:** P0 (Vital for the development).  
-### 3. Story 2 - BOARD:  
+**Priority:** P0 (Vital for the development). 
+### 2. Story 2 - BOARD: 
+Description: "As a user I want the map to include walls so it is not empty and boring."  
+**Size:** Medium (Around 2-3 hours).  
+**Priority:** P1 (Important for the development).  
+### 3. Story 3 - BOARD:  
 Description: "As a user I want the map to only show information my troops can see in order to make strategy more interesting."  
 **Size:** Large (Around 3-4 hours).  
 **Priority:** P0 (Vital for the development).  
+### 4. Story 1 - TROOPS:  
+Description: "As a user I want my troops to move so I can command them."  
+**Size:** Large (Around 3-4 hours).  
+**Priority:** P0 (Vital for the development). 
+### 5. Story 1 - DEVELOPER:  
+Description: "As a pair of users we want the game to change views from one another so we can play together."  
+**Size:** Large (Around 3-4 hours).  
+**Priority:** P1 (Important for the development).   
+
 
 ## Sprint Review
 During the sprint we have achieved most of our objectives, and worked in different aspects:
