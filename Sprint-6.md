@@ -19,7 +19,9 @@ Description: "As a user I want to be able to play with other players on each PC,
 **Size:** Large (Around 2-3 hours).  
 **Priority:** P0 (Vital for the development).  
 ## Sprint Review
+All proposed objectives have been implemented and the sprint goal was achieved. Overall, the game is in a good state, with a nice graphical interface, playable with automatic player, and with a multiplayer feature. We have focused on improving the game as much as possible during this last sprint, while refactoring the parts of the code that needed reviewing. However, we regret not having more time to add the different ideas we had for the game.
 ## Sprint Retrospective
 ### What went well during the sprint? 
-### What went wrong during the sprint?    
-### What can we learn and improve for the next sprint?    
+We had good communication and effective task management, which allowed everyone to contribute smoothly. Team members helped each other when needed, making the collaboration efficient and supportive.
+### What went wrong during the sprint? 
+We encountered some difficulties when releasing code that hadn’t been thoroughly tested, especially after certain refactorings. This occasionally led to unexpected issues and created a bit of chaos, which made parts of the process feel tedious and frustrating at times.   
