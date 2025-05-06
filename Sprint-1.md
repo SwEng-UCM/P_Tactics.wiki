@@ -31,7 +31,11 @@ Description: "As a user I want my troops to move so I can command them."
 ### 5. Story 1 - DEVELOPER:  
 Description: "As a pair of users we want the game to change views from one another so we can play together."  
 **Size:** Large (Around 3-4 hours).  
-**Priority:** P1 (Important for the development).   
+**Priority:** P1 (Important for the development).  
+### 6. Story 2 - DEVELOPER:  
+Description: "As a user I want to be able to get help/instructions, to understand how to play the game"  
+**Size:** Medium (Around 2-3 hours).  
+**Priority:** P1 (Important for the development).  
 
 
 ## Sprint Review
