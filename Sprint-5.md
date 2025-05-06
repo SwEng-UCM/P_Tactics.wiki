@@ -13,16 +13,20 @@ Description: "As a developer I want to play with an automatic player, so I can p
 ### 2. Story 2 - Requirements:  
 Description: "As a user I want to be able to have an undo command, so I can undo my actions in case I have made an error."  
 **Size:** Medium(Around 2-3 hours).   
-**Priority:** P0 (Vital for the development).  
+**Priority:** P0 (Vital for the development). 
 ### 3. Story 3 - Requirements:  
+Description: "As a user I want to be able to have a redo command, so I can redo my actions in case I have made an error."  
+**Size:** Medium(Around 2-3 hours).   
+**Priority:** P0 (Vital for the development).   
+### 4. Story 4 - Requirements:  
 Description: "As a user I want to be able to save/load my games, so I can continue playing later."  
 **Size:** Small (Less than 2 hours).    
 **Priority:** P0 (Vital for the development).  
-### 4. Story 3 - Objectives:  
+### 5. Story 3 - Objectives:  
 Description: "As a user I want to win by reaching a key tile (in case of continuous stalemate)."  
 **Size:** Small (Less than 2 hours).    
 **Priority:** P0 (Vital for the development).  
-### 5. Story 5 - GUI:  
+### 6. Story 5 - GUI:  
 Description: "As a user I want the map to include different interactables in order to make the game more interesting."  
 **Size:** Small (Around 2-3 hours).  
 **Priority:** P2 (Needed for the development).  
